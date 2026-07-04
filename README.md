@@ -33,7 +33,3 @@ No installation needed — it's a single HTML file.
 - HTML5 & CSS3 (custom properties, keyframe animations, clip-path)
 - Vanilla JavaScript (DOM generation, no libraries)
 - [Google Fonts](https://fonts.google.com) — Playfair Display, Cormorant Garamond, Jost
-
-## 📄 License
-
-Free to use, modify, and share.
