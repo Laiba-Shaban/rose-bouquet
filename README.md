@@ -18,7 +18,7 @@ Built with pure HTML, CSS, and vanilla JavaScript. No frameworks, no build step,
 No installation needed — it's a single HTML file.
 
 ### Host it live (GitHub Pages)
-1. live at 
+1. live at https://laiba-shaban.github.io/rose-bouquet/
 
 ## 🎮 How to Use
 
